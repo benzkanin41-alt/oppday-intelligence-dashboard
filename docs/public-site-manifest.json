@@ -1,16 +1,16 @@
 {
-  "snapshot_id": "3Q69-md-3Q69-scheduled-20261201-5ce75beb19e5-r1-5ce75beb19",
-  "last_updated_at": "2026-12-01T13:49:47Z",
-  "public_html_sha256": "d653f2e047228d889de6b5dfa5aae2aa00dfbe9fc48f54265b3aef968618246f",
+  "snapshot_id": "3Q69-md-3Q69-scheduled-20261202-6ce06860764d-r1-6ce0686076",
+  "last_updated_at": "2026-12-02T13:48:21Z",
+  "public_html_sha256": "6d30e5040dd09898e03622622ece6f011b5235139366c0433d5318083774d644",
   "source_audit_panels_excluded": true,
   "internal_data_json_excluded": true,
   "quarter_site_version": "oppday-quarter-site-v1",
   "default_quarter": "3Q69",
-  "quarter_catalog_sha256": "65195e650311734a795dad354278557f1b8874116a64325ed148df7d6ad41597",
+  "quarter_catalog_sha256": "c6b0c8ee4cda8ebac12754bd46148157bcbe1e0b3dc28e9581b398d306206681",
   "quarter_html_sha256": {
     "quarters/1Q70/index.html": "1833eeec18be36d543ad2e449f17a9a9d8a3e81c5fd4a92875636eea6f59486b",
     "quarters/4Q69/index.html": "939ec8d8674662d103250e03b5ccf20695af6c6abc7e9b67feeb4229107fea5b",
-    "quarters/3Q69/index.html": "0c1ad03fd5a63370ec8b7499e557e1fe9f27c7464d1029be2e44d6c0f55d9369",
+    "quarters/3Q69/index.html": "b451c8ffc6db72fdcdfbc2b676889cd17eb8e1e790f018e2b9ffb9fd98592ad7",
     "quarters/2Q69/index.html": "8f7e2e53801856bc2237e830c3026412f8c588d3b1b148bcf344eec694467941"
   }
 }
