@@ -29,12 +29,12 @@
       "label": "3Q69 · สิ้นงบ 30 กันยายน 2569",
       "status": "available",
       "path": "quarters/3Q69/index.html",
-      "covered_count": 315,
-      "event_date_count": 25,
-      "latest_event_date": "2026-12-02",
-      "last_updated_at": "2026-12-03T13:46:59Z",
+      "covered_count": 336,
+      "event_date_count": 26,
+      "latest_event_date": "2026-12-03",
+      "last_updated_at": "2026-12-04T14:04:57Z",
       "top50_count": 50,
-      "industry_count": 23
+      "industry_count": 24
     },
     {
       "quarter": "2Q69",
